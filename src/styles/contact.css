@@ -1,0 +1,97 @@
+.contact {
+  padding: 6rem 0;
+  text-align: center;
+  background: #fff;
+}
+*{
+    scroll-behavior: smooth;
+}
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 500px;
+  margin: 0 auto;
+  animation: slideInUp 0.8s ease-out;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.9rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  transition: border-color 0.4s ease-out, box-shadow 0.4s ease-out, transform 0.3s ease-out;
+}
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(26, 188, 156, 0.1);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent-color);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(26, 188, 156, 0.2);
+  transform: scale(1.02);
+}
+
+.contact-info {
+  margin-top: 2.5rem;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+  transition: color 0.3s ease-out;
+}
+
+.contact-info a {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  transition: color 0.3s ease-out, transform 0.3s ease-out;
+  display: inline-block;
+}
+
+.social-icons a:hover {
+  color: var(--accent-color);
+  transform: translateY(-5px) scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 4rem 0;
+  }
+
+  .contact-form {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

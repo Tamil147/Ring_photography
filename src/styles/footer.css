@@ -1,0 +1,46 @@
+.footer {
+  background: var(--secondary-color);
+  color: #fff;
+  padding: 2rem 0;
+  margin-top: 1rem;
+  animation: slideInUp 0.8s ease-out;
+}
+*{
+    scroll-behavior: smooth;
+}
+
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer .social-icons a {
+  margin-left: 0.75rem;
+  color: #fff;
+  transition: color 0.3s ease-out, transform 0.3s ease-out;
+  display: inline-block;
+}
+
+.footer .social-icons a:hover {
+  color: var(--accent-color);
+  transform: translateY(-3px) scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.5rem 0;
+  }
+
+  .footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer .social-icons a {
+    margin: 0 0.5rem;
+  }
+}
